@@ -51,6 +51,24 @@
       "parentUuid": "7c16e11b_9255b49f",
       "revId": "13e81fa3d043b7a14f41050b55c7060d62fd5c1f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7dbf5a92_72f8c87f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2025-03-10T09:08:40Z",
+      "side": 1,
+      "message": "update your own symbol list in android15-6.6 and pick it then.",
+      "parentUuid": "c754be6b_0c7b99da",
+      "revId": "13e81fa3d043b7a14f41050b55c7060d62fd5c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
