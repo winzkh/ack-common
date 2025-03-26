@@ -8,7 +8,7 @@
 
 #include <linux/errno.h>
 #include <linux/types.h>
-
+#include "xe_bo.h"
 #include "xe_pxp.h"
 
 struct drm_i915_gem_object;
@@ -32,7 +32,7 @@ static inline int intel_pxp_key_check(struct xe_pxp *pxp,
 
 static inline bool i915_gem_object_is_protected(const struct drm_i915_gem_object *obj)
 {
-	return false;
+	return xe_bo_is_protected(obj);
 }
 
 #endif
